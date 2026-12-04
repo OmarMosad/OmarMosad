@@ -42,7 +42,7 @@
 
 ### 🌐 Websites
 
-- 🐼 Panda Store → https://Pandastore.store  
+- 🐼 Panda Store → https://Pandastore.app  
 - 📊 TON Live Price → https://live-price-ton.netlify.app/  
 - 📿 Azkaary → https://azkaary.netlify.app/  
 
