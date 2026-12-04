@@ -50,7 +50,7 @@
 
 ### 🤖 Telegram Bots
 
-- 🐼 Panda Store Bot → https://t.me/PandaStores_bot  
+- 🐼 Panda Store Bot → https://t.me/PandaStoreApp  
 - 🎰 Roulette Panda → https://t.me/Roulette_Panda_Bot  
 - 🗳 Panda Votes → https://t.me/panda_votes_bot  
 - 💸 TON Prices → https://t.me/Ton_PricesBot  
